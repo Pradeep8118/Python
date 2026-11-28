@@ -1,0 +1,25 @@
+# 1.Check Git Installation: I checked whether Git was installed successfully on my computer using git --version.
+
+# 2. Configure Git Username: I configured my GitHub username using git config --global user.name "Pradeep8118".
+
+# 3. Configure Git Email: I configured my email address using git config --global user.email "pp8788022@gmail.com".
+
+# 4. Navigate to Project Folder: I navigated to my Python project folder using cd /d "C:\Python".
+
+# 5. Initialize Git Repository: I created a new local Git repository using git init.
+
+# 6. Add Project Files: I added all my Python project files to the staging area using git add ..
+
+# 7. Check Repository Status: I checked the added files and their status using git status.
+
+# 8. Rename Branch: I renamed the default branch to main using git branch -M main.
+
+# 9. Connect GitHub Repository: I connected my local repository to GitHub using git remote add origin https://github.com/Pradeep8118/Python.git.
+
+# 10. Commit Project Files: I saved all the staged files in the local repository using git commit -m "Python".
+
+# 11. Upload Project to GitHub: I uploaded my project files to GitHub using git push -u origin main.
+
+# 12. Verify Upload: I verified that all 20 Python files were successfully uploaded to my GitHub repository.
+
+# GitHub Repository: https://github.com/Pradeep8118/Python
